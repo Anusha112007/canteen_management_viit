@@ -1,0 +1,9 @@
+# Logs
+node_modules/
+.env
+dist/
+build/
+.vscode/
+*.zip
+tsc_errors.txt
+tsc_check_2.txt
